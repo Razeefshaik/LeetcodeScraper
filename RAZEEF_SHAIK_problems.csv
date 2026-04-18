@@ -1,0 +1,940 @@
+Title,Slug,Status
+Count Digit Appearances,count-digit-appearances,Accepted
+Mirror Distance of an Integer,mirror-distance-of-an-integer,Accepted
+Primary Department for Each Employee,primary-department-for-each-employee,Accepted
+The Number of Employees Which Report to Each Employee,the-number-of-employees-which-report-to-each-employee,Accepted
+Minimum Absolute Distance Between Mirror Pairs,minimum-absolute-distance-between-mirror-pairs,Accepted
+Closest Equal Element Queries,closest-equal-element-queries,Accepted
+Customers Who Bought All Products,customers-who-bought-all-products,Accepted
+Shortest Distance to Target String in a Circular Array,shortest-distance-to-target-string-in-a-circular-array,Accepted
+Minimum Total Distance Traveled,minimum-total-distance-traveled,Accepted
+Minimum Distance to the Target Element,minimum-distance-to-the-target-element,Accepted
+Longest Balanced Substring After One Swap,longest-balanced-substring-after-one-swap,Accepted
+Angles of a Triangle,angles-of-a-triangle,Accepted
+Find the Degree of Each Vertex,find-the-degree-of-each-vertex,Accepted
+Minimum Distance Between Three Equal Elements II,minimum-distance-between-three-equal-elements-ii,Accepted
+Maximum Value of Concatenated Binary Segments,maximum-value-of-concatenated-binary-segments,Accepted
+Minimum Operations to Transform Array into Alternating Prime,minimum-operations-to-transform-array-into-alternating-prime,Accepted
+Traffic Signal Color,traffic-signal-color,Accepted
+Minimum Distance Between Three Equal Elements I,minimum-distance-between-three-equal-elements-i,Accepted
+XOR After Range Multiplication Queries II,xor-after-range-multiplication-queries-ii,Accepted
+XOR After Range Multiplication Queries I,xor-after-range-multiplication-queries-i,Accepted
+Walking Robot Simulation II,walking-robot-simulation-ii,Accepted
+Walking Robot Simulation,walking-robot-simulation,Accepted
+Robot Return to Origin,robot-return-to-origin,Accepted
+Minimum Operations to Achieve At Least K Peaks,minimum-operations-to-achieve-at-least-k-peaks,Accepted
+Minimum Increase to Maximize Special Indices,minimum-increase-to-maximize-special-indices,Accepted
+Integers With Multiple Sum of Two Cubes,integers-with-multiple-sum-of-two-cubes,Accepted
+Mirror Frequency Distance,mirror-frequency-distance,Accepted
+Decode the Slanted Ciphertext,decode-the-slanted-ciphertext,Accepted
+Maximum Walls Destroyed by Robots,maximum-walls-destroyed-by-robots,Accepted
+Maximum Amount of Money Robot Can Earn,maximum-amount-of-money-robot-can-earn,Accepted
+Robot Collisions,robot-collisions,Accepted
+Check if Strings Can be Made Equal With Operations II,check-if-strings-can-be-made-equal-with-operations-ii,Accepted
+Minimum XOR Path in a Grid,minimum-xor-path-in-a-grid,Accepted
+Direction Assignments with Exactly K Visible People,direction-assignments-with-exactly-k-visible-people,Accepted
+Minimum Absolute Difference Between Two Values,minimum-absolute-difference-between-two-values,Accepted
+Check if Strings Can be Made Equal With Operations I,check-if-strings-can-be-made-equal-with-operations-i,Accepted
+Sum of Sortable Integers,sum-of-sortable-integers,Accepted
+Incremental Even-Weighted Cycle Queries,incremental-even-weighted-cycle-queries,Accepted
+Design Event Manager,design-event-manager,Accepted
+First Matching Character From Both Ends,first-matching-character-from-both-ends,Accepted
+Partition Array Into Three Parts With Equal Sum,partition-array-into-three-parts-with-equal-sum,Accepted
+Biggest Single Number,biggest-single-number,Accepted
+Find Followers Count,find-followers-count,Accepted
+Classes With at Least 5 Students,classes-with-at-least-5-students,Accepted
+Matrix Similarity After Cyclic Shifts,matrix-similarity-after-cyclic-shifts,Accepted
+Product Sales Analysis III,product-sales-analysis-iii,Accepted
+User Activity for the Past 30 Days I,user-activity-for-the-past-30-days-i,Accepted
+Equal Sum Grid Partition II,equal-sum-grid-partition-ii,Accepted
+Equal Sum Grid Partition I,equal-sum-grid-partition-i,Accepted
+Number of Unique Subjects Taught by Each Teacher,number-of-unique-subjects-taught-by-each-teacher,Accepted
+Immediate Food Delivery II,immediate-food-delivery-ii,Accepted
+Construct Product Matrix,construct-product-matrix,Accepted
+Monthly Transactions I,monthly-transactions-i,Accepted
+Queries Quality and Percentage,queries-quality-and-percentage,Accepted
+Percentage of Users Attended a Contest,percentage-of-users-attended-a-contest,Accepted
+Maximum Product Subarray,maximum-product-subarray,Accepted
+Maximum Non Negative Product in a Matrix,maximum-non-negative-product-in-a-matrix,Accepted
+Project Employees I,project-employees-i,Accepted
+Average Selling Price,average-selling-price,Accepted
+Not Boring Movies,not-boring-movies,Accepted
+Determine Whether Matrix Can Be Obtained By Rotation,determine-whether-matrix-can-be-obtained-by-rotation,Accepted
+Count Good Subarrays,count-good-subarrays,Accepted
+Minimum Removals to Achieve Target XOR,minimum-removals-to-achieve-target-xor,Accepted
+Construct Uniform Parity Array II,construct-uniform-parity-array-ii,Accepted
+Construct Uniform Parity Array I,construct-uniform-parity-array-i,Accepted
+Flip Square Submatrix Vertically,flip-square-submatrix-vertically,Accepted
+Minimum Absolute Difference in Sliding Submatrix,minimum-absolute-difference-in-sliding-submatrix,Accepted
+Confirmation Rate,confirmation-rate,Accepted
+Managers with at Least 5 Direct Reports,managers-with-at-least-5-direct-reports,Accepted
+Students and Examinations,students-and-examinations,Accepted
+Count Submatrices With Equal Frequency of X and Y,count-submatrices-with-equal-frequency-of-x-and-y,Accepted
+Employee Bonus,employee-bonus,Accepted
+Average Time of Process per Machine,average-time-of-process-per-machine,Accepted
+Count Submatrices with Top-Left Element and Sum Less Than k,count-submatrices-with-top-left-element-and-sum-less-than-k,Accepted
+Largest Submatrix With Rearrangements,largest-submatrix-with-rearrangements,Accepted
+Get Biggest Three Rhombus Sums in a Grid,get-biggest-three-rhombus-sums-in-a-grid,Accepted
+Fancy Sequence,fancy-sequence,Accepted
+Minimum Cost to Equalize Arrays Using Swaps,minimum-cost-to-equalize-arrays-using-swaps,Accepted
+Sum of GCD of Formed Pairs,sum-of-gcd-of-formed-pairs,Accepted
+First Unique Even Element,first-unique-even-element,Accepted
+Longest Arithmetic Sequence After Changing At Most One Element,longest-arithmetic-sequence-after-changing-at-most-one-element,Accepted
+Maximum Points Activated with One Addition,maximum-points-activated-with-one-addition,Accepted
+Count Commas in Range II,count-commas-in-range-ii,Accepted
+Count Commas in Range,count-commas-in-range,Accepted
+The k-th Lexicographical String of All Happy Strings of Length n,the-k-th-lexicographical-string-of-all-happy-strings-of-length-n,Accepted
+Minimum Number of Seconds to Make Mountain Height Zero,minimum-number-of-seconds-to-make-mountain-height-zero,Accepted
+Maximize Spanning Tree Stability with Upgrades,maximize-spanning-tree-stability-with-upgrades,Accepted
+Complement of Base 10 Integer,complement-of-base-10-integer,Accepted
+Customer Who Visited but Did Not Make Any Transactions,customer-who-visited-but-did-not-make-any-transactions,Accepted
+Product Sales Analysis I,product-sales-analysis-i,Accepted
+Replace Employee ID With The Unique Identifier,replace-employee-id-with-the-unique-identifier,Accepted
+Invalid Tweets,invalid-tweets,Accepted
+Article Views I,article-views-i,Accepted
+Big Countries,big-countries,Accepted
+Find Customer Referee,find-customer-referee,Accepted
+Recyclable and Low Fat Products,recyclable-and-low-fat-products,Accepted
+Find All Possible Stable Binary Arrays II,find-all-possible-stable-binary-arrays-ii,Accepted
+Find All Possible Stable Binary Arrays I,find-all-possible-stable-binary-arrays-i,Accepted
+Find Unique Binary String,find-unique-binary-string,Accepted
+Minimum Cost to Partition a Binary String,minimum-cost-to-partition-a-binary-string,Accepted
+Find the Smallest Balanced Index,find-the-smallest-balanced-index,Accepted
+Minimum Operations to Sort a String,minimum-operations-to-sort-a-string,Accepted
+Minimum Capacity Box,minimum-capacity-box,Accepted
+Minimum Number of Flips to Make the Binary String Alternating,minimum-number-of-flips-to-make-the-binary-string-alternating,Accepted
+Check if Binary String Has at Most One Segment of Ones,check-if-binary-string-has-at-most-one-segment-of-ones,Accepted
+Minimum Changes To Make Alternating Binary String,minimum-changes-to-make-alternating-binary-string,Accepted
+Special Positions in a Binary Matrix,special-positions-in-a-binary-matrix,Accepted
+Count Subarrays With K Distinct Integers,count-subarrays-with-k-distinct-integers,Accepted
+Minimum Swaps to Arrange a Binary Grid,minimum-swaps-to-arrange-a-binary-grid,Accepted
+Minimum Bitwise OR From Grid,minimum-bitwise-or-from-grid,Accepted
+Minimum Cost to Split into Ones,minimum-cost-to-split-into-ones,Accepted
+Trim Trailing Vowels,trim-trailing-vowels,Accepted
+Sum of K-Digit Numbers in a Range,sum-of-k-digit-numbers-in-a-range,Accepted
+Merge Close Characters,merge-close-characters,Accepted
+Smallest Pair With Different Frequencies,smallest-pair-with-different-frequencies,Accepted
+Sum of Root To Leaf Binary Numbers,sum-of-root-to-leaf-binary-numbers,Accepted
+Check If a String Contains All Binary Codes of Size K,check-if-a-string-contains-all-binary-codes-of-size-k,Accepted
+Binary Gap,binary-gap,Accepted
+Maximum Bitwise XOR After Rearrangement,maximum-bitwise-xor-after-rearrangement,Accepted
+Count Sequences to K,count-sequences-to-k,Accepted
+Check Digitorial Permutation,check-digitorial-permutation,Accepted
+Find the Score Difference in a Game,find-the-score-difference-in-a-game,Accepted
+Count Binary Substrings,count-binary-substrings,Accepted
+Binary Number with Alternating Bits,binary-number-with-alternating-bits,Accepted
+Binary Watch,binary-watch,Accepted
+Reverse Bits,reverse-bits,Accepted
+Add Binary,add-binary,Accepted
+Longest Almost-Palindromic Substring,longest-almost-palindromic-substring,Accepted
+First Element with Unique Frequency,first-element-with-unique-frequency,Accepted
+Toggle Light Bulbs,toggle-light-bulbs,Accepted
+House Robber V,house-robber-v,Accepted
+Number of Prefix Connected Groups,number-of-prefix-connected-groups,Accepted
+Weighted Word Mapping,weighted-word-mapping,Accepted
+Champagne Tower,champagne-tower,Accepted
+Maximum Number of Non-Overlapping Substrings,maximum-number-of-non-overlapping-substrings,Accepted
+Critical Connections in a Network,critical-connections-in-a-network,Accepted
+Longest Balanced Substring II,longest-balanced-substring-ii,Accepted
+Longest Balanced Substring I,longest-balanced-substring-i,Accepted
+Longest Balanced Subarray II,longest-balanced-subarray-ii,Accepted
+Longest Balanced Subarray I,longest-balanced-subarray-i,Accepted
+Balance a Binary Search Tree,balance-a-binary-search-tree,Accepted
+Balanced Binary Tree,balanced-binary-tree,Accepted
+Merge Adjacent Equal Elements,merge-adjacent-equal-elements,Accepted
+Partition List,partition-list,Accepted
+Maximum Score Using Exactly K Pairs,maximum-score-using-exactly-k-pairs,Accepted
+Count Subarrays With Cost Less Than or Equal to K,count-subarrays-with-cost-less-than-or-equal-to-k,Accepted
+Count Dominant Indices,count-dominant-indices,Accepted
+Minimum Deletions to Make String Balanced,minimum-deletions-to-make-string-balanced,Accepted
+Minimum Removals to Balance Array,minimum-removals-to-balance-array,Accepted
+Transformed Array,transformed-array,Accepted
+Trionic Array II,trionic-array-ii,Accepted
+Trionic Array I,trionic-array-i,Accepted
+Divide an Array Into Subarrays With Minimum Cost II,divide-an-array-into-subarrays-with-minimum-cost-ii,Accepted
+Divide an Array Into Subarrays With Minimum Cost I,divide-an-array-into-subarrays-with-minimum-cost-i,Accepted
+Longest Alternating Subarray After Removing At Most One Element,longest-alternating-subarray-after-removing-at-most-one-element,Accepted
+Design Ride Sharing System,design-ride-sharing-system,Accepted
+Final Element After Subarray Deletions,final-element-after-subarray-deletions,Accepted
+Count Monobit Integers,count-monobit-integers,Accepted
+Longest Strictly Increasing Subsequence With Non-Zero Bitwise AND,longest-strictly-increasing-subsequence-with-non-zero-bitwise-and,Accepted
+Minimum K to Reduce Array Within Limit,minimum-k-to-reduce-array-within-limit,Accepted
+Reverse Letters Then Special Characters in a String,reverse-letters-then-special-characters-in-a-string,Accepted
+Find Smallest Letter Greater Than Target,find-smallest-letter-greater-than-target,Accepted
+Find the Difference,find-the-difference,Accepted
+Find Minimum Time to Reach Last Room II,find-minimum-time-to-reach-last-room-ii,Accepted
+Minimum Cost to Convert String I,minimum-cost-to-convert-string-i,Accepted
+Find Minimum Time to Reach Last Room I,find-minimum-time-to-reach-last-room-i,Accepted
+Minimum Cost to Reach Destination in Time,minimum-cost-to-reach-destination-in-time,Accepted
+Minimum Cost Path with Edge Reversals,minimum-cost-path-with-edge-reversals,Accepted
+Minimum Absolute Difference,minimum-absolute-difference,Accepted
+Minimum Difference Between Highest and Lowest of K Scores,minimum-difference-between-highest-and-lowest-of-k-scores,Accepted
+Find Nth Smallest Integer With K One Bits,find-nth-smallest-integer-with-k-one-bits,Accepted
+Pythagorean Distance Nodes in a Tree,pythagorean-distance-nodes-in-a-tree,Accepted
+Rotate Non Negative Elements,rotate-non-negative-elements,Accepted
+Minimum Prefix Removal to Make Array Strictly Increasing,minimum-prefix-removal-to-make-array-strictly-increasing,Accepted
+Minimize Maximum Pair Sum in Array,minimize-maximum-pair-sum-in-array,Accepted
+Minimum Pair Removal to Sort Array I,minimum-pair-removal-to-sort-array-i,Accepted
+Construct the Minimum Bitwise Array II,construct-the-minimum-bitwise-array-ii,Accepted
+Construct the Minimum Bitwise Array I,construct-the-minimum-bitwise-array-i,Accepted
+Maximum Side Length of a Square with Sum Less than or Equal to Threshold,maximum-side-length-of-a-square-with-sum-less-than-or-equal-to-threshold,Accepted
+Design Auction System,design-auction-system,Accepted
+Maximum Capacity Within Budget,maximum-capacity-within-budget,Accepted
+Vowel-Consonant Score,vowel-consonant-score,Accepted
+Separate Squares I,separate-squares-i,Accepted
+Minimum Time Visiting All Points,minimum-time-visiting-all-points,Accepted
+Maximal Rectangle,maximal-rectangle,Accepted
+Rising Temperature,rising-temperature,Accepted
+Minimum ASCII Delete Sum for Two Strings,minimum-ascii-delete-sum-for-two-strings,Accepted
+Smallest Subtree with all the Deepest Nodes,smallest-subtree-with-all-the-deepest-nodes,Accepted
+Max Dot Product of Two Subsequences,max-dot-product-of-two-subsequences,Accepted
+Maximum Product of Splitted Binary Tree,maximum-product-of-splitted-binary-tree,Accepted
+Maximum Level Sum of a Binary Tree,maximum-level-sum-of-a-binary-tree,Accepted
+Maximum Matrix Sum,maximum-matrix-sum,Accepted
+Four Divisors,four-divisors,Accepted
+Shortest Distance to a Character,shortest-distance-to-a-character,Accepted
+Candy,candy,Accepted
+Find Maximum Value in a Constrained Sequence,find-maximum-value-in-a-constrained-sequence,Accepted
+Minimum Subarray Length With Distinct Sum At Least K,minimum-subarray-length-with-distinct-sum-at-least-k,Accepted
+Reverse String Prefix,reverse-string-prefix,Accepted
+Plus One,plus-one,Accepted
+Smallest All-Ones Multiple,smallest-all-ones-multiple,Accepted
+Minimum Cost to Acquire Required Items,minimum-cost-to-acquire-required-items,Accepted
+Maximum Score of a Split,maximum-score-of-a-split,Accepted
+Minimum Swaps to Avoid Forbidden Values,minimum-swaps-to-avoid-forbidden-values,Accepted
+Minimum Deletion Cost to Make All Characters Equal,minimum-deletion-cost-to-make-all-characters-equal,Accepted
+Last Remaining Integer After Alternating Deletion Operations,last-remaining-integer-after-alternating-deletion-operations,Accepted
+Maximum Score After Binary Swaps,maximum-score-after-binary-swaps,Accepted
+Maximum Sum of Three Numbers Divisible by Three,maximum-sum-of-three-numbers-divisible-by-three,Accepted
+Minimum Number of Operations to Have Distinct Elements,minimum-number-of-operations-to-have-distinct-elements,Accepted
+Nth Digit,nth-digit,Accepted
+Minimum Size Subarray Sum,minimum-size-subarray-sum,Accepted
+Exclusive Time of Functions,exclusive-time-of-functions,Accepted
+Evaluate Reverse Polish Notation,evaluate-reverse-polish-notation,Accepted
+Minimum Moves to Balance Circular Array,minimum-moves-to-balance-circular-array,Accepted
+Reverse Words With Same Vowel Count,reverse-words-with-same-vowel-count,Accepted
+Absolute Difference Between Maximum and Minimum K Elements,absolute-difference-between-maximum-and-minimum-k-elements,Accepted
+Count Mentions Per User,count-mentions-per-user,Accepted
+Concatenate Non-Zero Digits and Multiply by Sum II,concatenate-non-zero-digits-and-multiply-by-sum-ii,Accepted
+Find Maximum Balanced XOR Subarray Length,find-maximum-balanced-xor-subarray-length,Accepted
+Concatenate Non-Zero Digits and Multiply by Sum I,concatenate-non-zero-digits-and-multiply-by-sum-i,Accepted
+Lexicographically Smallest Negated Permutation that Sums to Target,lexicographically-smallest-negated-permutation-that-sums-to-target,Accepted
+Total Waviness of Numbers in Range I,total-waviness-of-numbers-in-range-i,Accepted
+Minimum Number of Flips to Reverse Binary String,minimum-number-of-flips-to-reverse-binary-string,Accepted
+Keep Multiplying Found Values by Two,keep-multiplying-found-values-by-two,Accepted
+1-bit and 2-bit Characters,1-bit-and-2-bit-characters,Accepted
+Count Stable Subarrays,count-stable-subarrays,Accepted
+Check If All 1's Are at Least Length K Places Away,check-if-all-1s-are-at-least-length-k-places-away,Accepted
+Count Distinct Integers After Removing Zeros,count-distinct-integers-after-removing-zeros,Accepted
+Minimum String Length After Balanced Removals,minimum-string-length-after-balanced-removals,Accepted
+Maximize Expression of Three Elements,maximize-expression-of-three-elements,Accepted
+Count the Number of Substrings With Dominant Ones,count-the-number-of-substrings-with-dominant-ones,Accepted
+Increment Submatrices by One,increment-submatrices-by-one,Accepted
+Build an Array With Stack Operations,build-an-array-with-stack-operations,Accepted
+Maximum Number of Operations to Move Ones to the End,maximum-number-of-operations-to-move-ones-to-the-end,Accepted
+Find All Numbers Disappeared in an Array,find-all-numbers-disappeared-in-an-array,Accepted
+How Many Numbers Are Smaller Than the Current Number,how-many-numbers-are-smaller-than-the-current-number,Accepted
+Set Mismatch,set-mismatch,Accepted
+Max Consecutive Ones,max-consecutive-ones,Accepted
+Shuffle the Array,shuffle-the-array,Accepted
+Concatenation of Array,concatenation-of-array,Accepted
+Minimum Number of Operations to Make All Array Elements Equal to 1,minimum-number-of-operations-to-make-all-array-elements-equal-to-1,Accepted
+Path with Maximum Probability,path-with-maximum-probability,Accepted
+Ones and Zeroes,ones-and-zeroes,Accepted
+Minimum Operations to Convert All Elements to Zero,minimum-operations-to-convert-all-elements-to-zero,Accepted
+Count Operations to Obtain Zero,count-operations-to-obtain-zero,Accepted
+Count Subarrays With Majority Element I,count-subarrays-with-majority-element-i,Accepted
+Maximum Path Score in a Grid,maximum-path-score-in-a-grid,Accepted
+Longest Non-Decreasing Subarray After Replacing at Most One Element,longest-non-decreasing-subarray-after-replacing-at-most-one-element,Accepted
+Minimum Moves to Equal Array Elements III,minimum-moves-to-equal-array-elements-iii,Accepted
+Populating Next Right Pointers in Each Node II,populating-next-right-pointers-in-each-node-ii,Accepted
+Unique Binary Search Trees,unique-binary-search-trees,Accepted
+Unique Binary Search Trees II,unique-binary-search-trees-ii,Accepted
+Power Grid Maintenance,power-grid-maintenance,Accepted
+House Robber III,house-robber-iii,Accepted
+Binary Tree Level Order Traversal II,binary-tree-level-order-traversal-ii,Accepted
+Path Sum II,path-sum-ii,Accepted
+Path Sum,path-sum,Accepted
+Minimum Depth of Binary Tree,minimum-depth-of-binary-tree,Accepted
+Find X-Sum of All K-Long Subarrays I,find-x-sum-of-all-k-long-subarrays-i,Accepted
+Minimum Time to Make Rope Colorful,minimum-time-to-make-rope-colorful,Accepted
+Count Unguarded Cells in the Grid,count-unguarded-cells-in-the-grid,Accepted
+Minimum Time to Complete All Deliveries,minimum-time-to-complete-all-deliveries,Accepted
+Maximum Product of Three Elements After One Replacement,maximum-product-of-three-elements-after-one-replacement,Accepted
+Find Missing Elements,find-missing-elements,Accepted
+Remove Nodes From Linked List,remove-nodes-from-linked-list,Accepted
+Delete Nodes From Linked List Present in Array,delete-nodes-from-linked-list-present-in-array,Accepted
+Interleaving String,interleaving-string,Accepted
+The Two Sneaky Numbers of Digitville,the-two-sneaky-numbers-of-digitville,Accepted
+Stone Game II,stone-game-ii,Accepted
+Minimum Number of Increments on Subarrays to Form a Target Array,minimum-number-of-increments-on-subarrays-to-form-a-target-array,Accepted
+Stone Game,stone-game,Accepted
+Smallest Number With All Set Bits,smallest-number-with-all-set-bits,Accepted
+Partition Array for Maximum Sum,partition-array-for-maximum-sum,Accepted
+Count Sorted Vowel Strings,count-sorted-vowel-strings,Accepted
+Make Array Elements Equal to Zero,make-array-elements-equal-to-zero,Accepted
+Partition Array to Minimize XOR,partition-array-to-minimize-xor,Accepted
+Number of Laser Beams in a Bank,number-of-laser-beams-in-a-bank,Accepted
+Check if There is a Valid Partition For The Array,check-if-there-is-a-valid-partition-for-the-array,Accepted
+Simple Bank System,simple-bank-system,Accepted
+Minimum Operations to Transform Array,minimum-operations-to-transform-array,Accepted
+Maximize Sum of Squares of Digits,maximize-sum-of-squares-of-digits,Accepted
+Lexicographically Smallest String After Reverse,lexicographically-smallest-string-after-reverse,Accepted
+Minimum Replacements to Sort the Array,minimum-replacements-to-sort-the-array,Accepted
+First Letter to Appear Twice,first-letter-to-appear-twice,Accepted
+Design a Number Container System,design-a-number-container-system,Accepted
+Calculate Money in Leetcode Bank,calculate-money-in-leetcode-bank,Accepted
+Smallest Number in Infinite Set,smallest-number-in-infinite-set,Accepted
+Check If Digits Are Equal in String After Operations I,check-if-digits-are-equal-in-string-after-operations-i,Accepted
+Maximum Beauty of an Array After Applying Operation,maximum-beauty-of-an-array-after-applying-operation,Accepted
+Find the Safest Path in a Grid,find-the-safest-path-in-a-grid,Accepted
+Minimum Absolute Difference Between Elements With Constraint,minimum-absolute-difference-between-elements-with-constraint,Accepted
+Determine if a Cell Is Reachable at a Given Time,determine-if-a-cell-is-reachable-at-a-given-time,Accepted
+Count Pairs of Points With Distance k,count-pairs-of-points-with-distance-k,Accepted
+Maximum Number of K-Divisible Components,maximum-number-of-k-divisible-components,Accepted
+Minimum Increment Operations to Make Array Beautiful,minimum-increment-operations-to-make-array-beautiful,Accepted
+Find Champion II,find-champion-ii,Accepted
+Find Champion I,find-champion-i,Accepted
+Final Value of Variable After Performing Operations,final-value-of-variable-after-performing-operations,Accepted
+Lexicographically Smallest Permutation Greater Than Target,lexicographically-smallest-permutation-greater-than-target,Accepted
+Smallest Missing Multiple of K,smallest-missing-multiple-of-k,Accepted
+Maximum Number of Distinct Elements After Operations,maximum-number-of-distinct-elements-after-operations,Accepted
+Maximum Score After Applying Operations on a Tree,maximum-score-after-applying-operations-on-a-tree,Accepted
+Divide Array Into Arrays With Max Difference,divide-array-into-arrays-with-max-difference,Accepted
+Minimum Cost to Make Array Equalindromic,minimum-cost-to-make-array-equalindromic,Accepted
+Find the Closest Palindrome,find-the-closest-palindrome,Accepted
+Smallest Missing Non-negative Integer After Operations,smallest-missing-non-negative-integer-after-operations,Accepted
+Find Longest Special Substring That Occurs Thrice I,find-longest-special-substring-that-occurs-thrice-i,Accepted
+Adjacent Increasing Subarrays Detection II,adjacent-increasing-subarrays-detection-ii,Accepted
+Adjacent Increasing Subarrays Detection I,adjacent-increasing-subarrays-detection-i,Accepted
+Find Resultant Array After Removing Anagrams,find-resultant-array-after-removing-anagrams,Accepted
+Sum of Perfect Square Ancestors,sum-of-perfect-square-ancestors,Accepted
+Sum of Elements With Frequency Divisible by K,sum-of-elements-with-frequency-divisible-by-k,Accepted
+Design Exam Scores Tracker,design-exam-scores-tracker,Accepted
+Longest Fibonacci Subarray,longest-fibonacci-subarray,Accepted
+Equal Score Substrings,equal-score-substrings,Accepted
+Successful Pairs of Spells and Potions,successful-pairs-of-spells-and-potions,Accepted
+Avoid Flood in The City,avoid-flood-in-the-city,Accepted
+Consecutive Numbers Sum,consecutive-numbers-sum,Accepted
+Validate IP Address,validate-ip-address,Accepted
+Swim in Rising Water,swim-in-rising-water,Accepted
+Pacific Atlantic Water Flow,pacific-atlantic-water-flow,Accepted
+Maximum Balanced Shipments,maximum-balanced-shipments,Accepted
+Remove K-Balanced Substrings,remove-k-balanced-substrings,Accepted
+Longest Subsequence With Non-Zero Bitwise XOR,longest-subsequence-with-non-zero-bitwise-xor,Accepted
+Compute Alternating Sum,compute-alternating-sum,Accepted
+Possible Bipartition,possible-bipartition,Accepted
+Divisor Game,divisor-game,Accepted
+Min Cost Climbing Stairs,min-cost-climbing-stairs,Accepted
+Is Subsequence,is-subsequence,Accepted
+Container With Most Water,container-with-most-water,Accepted
+Implement Router,implement-router,Accepted
+Water Bottles II,water-bottles-ii,Accepted
+Design Task Manager,design-task-manager,Accepted
+Design a Food Rating System,design-a-food-rating-system,Accepted
+Find Triangular Sum of an Array,find-triangular-sum-of-an-array,Accepted
+Water Bottles,water-bottles,Accepted
+Split Array With Minimum Difference,split-array-with-minimum-difference,Accepted
+Compute Decimal Representation,compute-decimal-representation,Accepted
+Distinct Points Reachable After Substring Removal,distinct-points-reachable-after-substring-removal,Accepted
+Climbing Stairs II,climbing-stairs-ii,Accepted
+Majority Frequency Characters,majority-frequency-characters,Accepted
+Count Elements With Maximum Frequency,count-elements-with-maximum-frequency,Accepted
+Delete and Earn,delete-and-earn,Accepted
+Compare Version Numbers,compare-version-numbers,Accepted
+Split and Merge Array Transformation,split-and-merge-array-transformation,Accepted
+Maximum Total Subarray Value I,maximum-total-subarray-value-i,Accepted
+Bitwise OR of Even Numbers in an Array,bitwise-or-of-even-numbers-in-an-array,Accepted
+Maximum Number of Words You Can Type,maximum-number-of-words-you-can-type,Accepted
+Counting Bits,counting-bits,Accepted
+Number of Stable Subsequences,number-of-stable-subsequences,Accepted
+Maximize Sum of At Most K Distinct Elements,maximize-sum-of-at-most-k-distinct-elements,Accepted
+Earliest Time to Finish One Task,earliest-time-to-finish-one-task,Accepted
+Find Most Frequent Vowel and Consonant,find-most-frequent-vowel-and-consonant,Accepted
+Maximum XOR of Subsequences,maximum-xor-of-subsequences,Accepted
+ Minimum Discards to Balance Inventory,minimum-discards-to-balance-inventory,Accepted
+Smallest Absent Positive Greater Than Average,smallest-absent-positive-greater-than-average,Accepted
+Vowels Game in a String,vowels-game-in-a-string,Accepted
+Maximum Split of Positive Even Integers,maximum-split-of-positive-even-integers,Accepted
+Sort Vowels in a String,sort-vowels-in-a-string,Accepted
+Number of People Aware of a Secret,number-of-people-aware-of-a-secret,Accepted
+Convert Integer to the Sum of Two No-Zero Integers,convert-integer-to-the-sum-of-two-no-zero-integers,Accepted
+Reorder Routes to Make All Paths Lead to the City Zero,reorder-routes-to-make-all-paths-lead-to-the-city-zero,Accepted
+Get Watched Videos by Your Friends,get-watched-videos-by-your-friends,Accepted
+Find N Unique Integers Sum up to Zero,find-n-unique-integers-sum-up-to-zero,Accepted
+Count Bowl Subarrays,count-bowl-subarrays,Accepted
+Minimum Operations to Transform String,minimum-operations-to-transform-string,Accepted
+Minimum Operations to Equalize Array,minimum-operations-to-equalize-array,Accepted
+Satisfiability of Equality Equations,satisfiability-of-equality-equations,Accepted
+Loud and Rich,loud-and-rich,Accepted
+Maximal Network Rank,maximal-network-rank,Accepted
+XOR Operation in an Array,xor-operation-in-an-array,Accepted
+Decode XORed Array,decode-xored-array,Accepted
+Generate Binary Strings Without Adjacent Zeros,generate-binary-strings-without-adjacent-zeros,Accepted
+Find The Original Array of Prefix Xor,find-the-original-array-of-prefix-xor,Accepted
+Count the Number of Consistent Strings,count-the-number-of-consistent-strings,Accepted
+Minimum Operations to Make the Integer Zero,minimum-operations-to-make-the-integer-zero,Accepted
+Maximum Total Importance of Roads,maximum-total-importance-of-roads,Accepted
+All Paths From Source to Target,all-paths-from-source-to-target,Accepted
+Min Cost to Connect All Points,min-cost-to-connect-all-points,Accepted
+Minimum Number of Vertices to Reach All Nodes,minimum-number-of-vertices-to-reach-all-nodes,Accepted
+Find Center of Star Graph,find-center-of-star-graph,Accepted
+Network Recovery Pathways,network-recovery-pathways,Accepted
+Car Pooling,car-pooling,Accepted
+Time Needed to Inform All Employees,time-needed-to-inform-all-employees,Accepted
+RLE Iterator,rle-iterator,Accepted
+Find Closest Person,find-closest-person,Accepted
+Find the Number of Ways to Place People II,find-the-number-of-ways-to-place-people-ii,Accepted
+Minimum Height Trees,minimum-height-trees,Accepted
+Find the Number of Ways to Place People I,find-the-number-of-ways-to-place-people-i,Accepted
+Minimum Time for K Connected Components,minimum-time-for-k-connected-components,Accepted
+Minimize Maximum Component Cost,minimize-maximum-component-cost,Accepted
+Maximum Average Pass Ratio,maximum-average-pass-ratio,Accepted
+Bitwise AND of Numbers Range,bitwise-and-of-numbers-range,Accepted
+Single Number II,single-number-ii,Accepted
+Gray Code,gray-code,Accepted
+Largest Combination With Bitwise AND Greater Than Zero,largest-combination-with-bitwise-and-greater-than-zero,Accepted
+Maximum Product of Word Lengths,maximum-product-of-word-lengths,Accepted
+Number of 1 Bits,number-of-1-bits,Accepted
+Maximum Product of Two Integers With No Common Bits,maximum-product-of-two-integers-with-no-common-bits,Accepted
+Partition to K Equal Sum Subsets,partition-to-k-equal-sum-subsets,Accepted
+Balanced K-Factor Decomposition,balanced-k-factor-decomposition,Accepted
+Restore Finishing Order,restore-finishing-order,Accepted
+Two-Letter Card Game,two-letter-card-game,Accepted
+Twisted Mirror Path Count,twisted-mirror-path-count,Accepted
+Find The Least Frequent Digit,find-the-least-frequent-digit,Accepted
+Integer to Roman,integer-to-roman,Accepted
+Kth Smallest Element in a Sorted Matrix,kth-smallest-element-in-a-sorted-matrix,Accepted
+X of a Kind in a Deck of Cards,x-of-a-kind-in-a-deck-of-cards,Accepted
+Partition Equal Subset Sum,partition-equal-subset-sum,Accepted
+Alice and Bob Playing Flower Game,alice-and-bob-playing-flower-game,Accepted
+Minimum Path Sum,minimum-path-sum,Accepted
+Sort Matrix by Diagonals,sort-matrix-by-diagonals,Accepted
+Letter Combinations of a Phone Number,letter-combinations-of-a-phone-number,Accepted
+3Sum Closest,3sum-closest,Accepted
+3Sum,3sum,Accepted
+Unique Paths,unique-paths,Accepted
+House Robber,house-robber,Accepted
+Climbing Stairs,climbing-stairs,Accepted
+Maximum Area of Longest Diagonal Rectangle,maximum-area-of-longest-diagonal-rectangle,Accepted
+Split Array Largest Sum,split-array-largest-sum,Accepted
+Diagonal Traverse,diagonal-traverse,Accepted
+Single Element in a Sorted Array,single-element-in-a-sorted-array,Accepted
+Find Minimum in Rotated Sorted Array,find-minimum-in-rotated-sorted-array,Accepted
+Search in Rotated Sorted Array II,search-in-rotated-sorted-array-ii,Accepted
+Search in Rotated Sorted Array,search-in-rotated-sorted-array,Accepted
+Search Insert Position,search-insert-position,Accepted
+Binary Search,binary-search,Accepted
+Longest Subarray of 1's After Deleting One Element,longest-subarray-of-1s-after-deleting-one-element,Accepted
+Partition Array Into K-Distinct Groups,partition-array-into-k-distinct-groups,Accepted
+GCD of Odd and Even Sums,gcd-of-odd-and-even-sums,Accepted
+Flatten Nested List Iterator,flatten-nested-list-iterator,Accepted
+Best Time to Buy and Sell Stock II,best-time-to-buy-and-sell-stock-ii,Accepted
+Find the Minimum Area to Cover All Ones I,find-the-minimum-area-to-cover-all-ones-i,Accepted
+Decode String,decode-string,Accepted
+Number of Zero-Filled Subarrays,number-of-zero-filled-subarrays,Accepted
+Count Submatrices With All Ones,count-submatrices-with-all-ones,Accepted
+Random Pick Index,random-pick-index,Accepted
+Employee Importance,employee-importance,Accepted
+Combinations,combinations,Accepted
+Group Anagrams,group-anagrams,Accepted
+Count Square Submatrices with All Ones,count-square-submatrices-with-all-ones,Accepted
+Search Suggestions System,search-suggestions-system,Accepted
+Game of Life,game-of-life,Accepted
+Minimum Remove to Make Valid Parentheses,minimum-remove-to-make-valid-parentheses,Accepted
+Palindromic Substrings,palindromic-substrings,Accepted
+K Closest Points to Origin,k-closest-points-to-origin,Accepted
+Where Will the Ball Fall,where-will-the-ball-fall,Accepted
+Minimum Falling Path Sum,minimum-falling-path-sum,Accepted
+Binary Search Tree Iterator,binary-search-tree-iterator,Accepted
+Number of Perfect Pairs,number-of-perfect-pairs,Accepted
+Minimum Sum After Divisible Sum Deletions,minimum-sum-after-divisible-sum-deletions,Accepted
+Best Time to Buy and Sell Stock using Strategy,best-time-to-buy-and-sell-stock-using-strategy,Accepted
+Minimum Sensors to Cover Grid,minimum-sensors-to-cover-grid,Accepted
+Delete Nodes And Return Forest,delete-nodes-and-return-forest,Accepted
+Keys and Rooms,keys-and-rooms,Accepted
+Number of Good Ways to Split a String,number-of-good-ways-to-split-a-string,Accepted
+Max Area of Island,max-area-of-island,Accepted
+Generate Parentheses,generate-parentheses,Accepted
+Maximum 69 Number,maximum-69-number,Accepted
+Maximum Difference Between Node and Ancestor,maximum-difference-between-node-and-ancestor,Accepted
+Battleships in a Board,battleships-in-a-board,Accepted
+N-ary Tree Preorder Traversal,n-ary-tree-preorder-traversal,Accepted
+All Elements in Two Binary Search Trees,all-elements-in-two-binary-search-trees,Accepted
+Power of Four,power-of-four,Accepted
+All Possible Full Binary Trees,all-possible-full-binary-trees,Accepted
+Max Increase to Keep City Skyline,max-increase-to-keep-city-skyline,Accepted
+Deepest Leaves Sum,deepest-leaves-sum,Accepted
+Contains Duplicate,contains-duplicate,Accepted
+Largest 3-Same-Digit Number in String,largest-3-same-digit-number-in-string,Accepted
+Find a Peak Element II,find-a-peak-element-ii,Accepted
+Capacity To Ship Packages Within D Days,capacity-to-ship-packages-within-d-days,Accepted
+Minimum Number of Days to Make m Bouquets,minimum-number-of-days-to-make-m-bouquets,Accepted
+Power of Three,power-of-three,Accepted
+Minimum Genetic Mutation,minimum-genetic-mutation,Accepted
+Ways to Express an Integer as Sum of Powers,ways-to-express-an-integer-as-sum-of-powers,Accepted
+Clone Graph,clone-graph,Accepted
+Range Product Queries of Powers,range-product-queries-of-powers,Accepted
+Number of Ways to Arrive at Destination,number-of-ways-to-arrive-at-destination,Accepted
+Network Delay Time,network-delay-time,Accepted
+Cheapest Flights Within K Stops,cheapest-flights-within-k-stops,Accepted
+Shortest Path in Binary Matrix,shortest-path-in-binary-matrix,Accepted
+Reordered Power of 2,reordered-power-of-2,Accepted
+Is Graph Bipartite?,is-graph-bipartite,Accepted
+Power of Two,power-of-two,Accepted
+Word Ladder II,word-ladder-ii,Accepted
+Word Ladder,word-ladder,Accepted
+Fruits Into Baskets III,fruits-into-baskets-iii,Accepted
+Number of Enclaves,number-of-enclaves,Accepted
+Surrounded Regions,surrounded-regions,Accepted
+Rotting Oranges,rotting-oranges,Accepted
+Fruits Into Baskets II,fruits-into-baskets-ii,Accepted
+Maximum Sum BST in Binary Tree,maximum-sum-bst-in-binary-tree,Accepted
+Serialize and Deserialize Binary Tree,serialize-and-deserialize-binary-tree,Accepted
+Fruit Into Baskets,fruit-into-baskets,Accepted
+Convert Sorted Array to Binary Search Tree,convert-sorted-array-to-binary-search-tree,Accepted
+Rearranging Fruits,rearranging-fruits,Accepted
+Populating Next Right Pointers in Each Node,populating-next-right-pointers-in-each-node,Accepted
+Pascal's Triangle,pascals-triangle,Accepted
+Root Equals Sum of Children,root-equals-sum-of-children,Accepted
+Construct Binary Tree from Inorder and Postorder Traversal,construct-binary-tree-from-inorder-and-postorder-traversal,Accepted
+Construct Binary Tree from Preorder and Inorder Traversal,construct-binary-tree-from-preorder-and-inorder-traversal,Accepted
+Bitwise ORs of Subarrays,bitwise-ors-of-subarrays,Accepted
+Same Tree,same-tree,Accepted
+Diameter of Binary Tree,diameter-of-binary-tree,Accepted
+Longest ZigZag Path in a Binary Tree,longest-zigzag-path-in-a-binary-tree,Accepted
+Longest Subarray With Maximum Bitwise AND,longest-subarray-with-maximum-bitwise-and,Accepted
+Vertical Order Traversal of a Binary Tree,vertical-order-traversal-of-a-binary-tree,Accepted
+Binary Tree Right Side View,binary-tree-right-side-view,Accepted
+Smallest Subarrays With Maximum Bitwise OR,smallest-subarrays-with-maximum-bitwise-or,Accepted
+Binary Tree Inorder Traversal,binary-tree-inorder-traversal,Accepted
+Count Number of Maximum Bitwise-OR Subsets,count-number-of-maximum-bitwise-or-subsets,Accepted
+Repeated Substring Pattern,repeated-substring-pattern,Accepted
+Repeated String Match,repeated-string-match,Accepted
+Sliding Window Maximum,sliding-window-maximum,Accepted
+Longest Palindromic Substring,longest-palindromic-substring,Accepted
+Maximum Unique Subarray Sum After Deletion,maximum-unique-subarray-sum-after-deletion,Accepted
+Find the Maximum Length of Valid Subsequence II,find-the-maximum-length-of-valid-subsequence-ii,Accepted
+Longest Increasing Subsequence,longest-increasing-subsequence,Accepted
+Find the Maximum Length of Valid Subsequence I,find-the-maximum-length-of-valid-subsequence-i,Accepted
+LFU Cache,lfu-cache,Accepted
+Maximum Frequency Stack,maximum-frequency-stack,Accepted
+Valid Word,valid-word,Accepted
+LRU Cache,lru-cache,Accepted
+Implement Queue using Stacks,implement-queue-using-stacks,Accepted
+Implement Stack using Queues,implement-stack-using-queues,Accepted
+Convert Binary Number in a Linked List to Integer,convert-binary-number-in-a-linked-list-to-integer,Accepted
+Find Median from Data Stream,find-median-from-data-stream,Accepted
+Kth Largest Element in an Array,kth-largest-element-in-an-array,Accepted
+Median of Two Sorted Arrays,median-of-two-sorted-arrays,Accepted
+Maximum Matching of Players With Trainers,maximum-matching-of-players-with-trainers,Accepted
+Permutation Sequence,permutation-sequence,Accepted
+Permutations II,permutations-ii,Accepted
+Permutations,permutations,Accepted
+Word Break,word-break,Accepted
+Reschedule Meetings for Maximum Free Time II,reschedule-meetings-for-maximum-free-time-ii,Accepted
+Reschedule Meetings for Maximum Free Time I,reschedule-meetings-for-maximum-free-time-i,Accepted
+Flatten Binary Tree to Linked List,flatten-binary-tree-to-linked-list,Accepted
+Intersection of Two Linked Lists,intersection-of-two-linked-lists,Accepted
+Merge Two Sorted Lists,merge-two-sorted-lists,Accepted
+Reverse Linked List,reverse-linked-list,Accepted
+Longest Substring Without Repeating Characters,longest-substring-without-repeating-characters,Accepted
+4Sum,4sum,Accepted
+Two Sum,two-sum,Accepted
+Maximum Number of Events That Can Be Attended,maximum-number-of-events-that-can-be-attended,Accepted
+Reverse Pairs,reverse-pairs,Accepted
+Finding Pairs With a Certain Sum,finding-pairs-with-a-certain-sum,Accepted
+Find Lucky Integer in an Array,find-lucky-integer-in-an-array,Accepted
+Find the K-th Character in String Game II,find-the-k-th-character-in-string-game-ii,Accepted
+Find the K-th Character in String Game I,find-the-k-th-character-in-string-game-i,Accepted
+Magic Squares In Grid,magic-squares-in-grid,Accepted
+Find the Original Typed String II,find-the-original-typed-string-ii,Accepted
+Maximum XOR With an Element From Array,maximum-xor-with-an-element-from-array,Accepted
+Maximum XOR of Two Numbers in an Array,maximum-xor-of-two-numbers-in-an-array,Accepted
+Find the Original Typed String I,find-the-original-typed-string-i,Accepted
+Longest Harmonious Subsequence,longest-harmonious-subsequence,Accepted
+Implement Trie (Prefix Tree),implement-trie-prefix-tree,Accepted
+Number of Subsequences That Satisfy the Given Sum Condition,number-of-subsequences-that-satisfy-the-given-sum-condition,Accepted
+Two Sum IV - Input is a BST,two-sum-iv-input-is-a-bst,Accepted
+Longest Binary Subsequence Less Than or Equal to K,longest-binary-subsequence-less-than-or-equal-to-k,Accepted
+Construct Binary Search Tree from Preorder Traversal,construct-binary-search-tree-from-preorder-traversal,Accepted
+Lowest Common Ancestor of a Binary Search Tree,lowest-common-ancestor-of-a-binary-search-tree,Accepted
+Find K Pairs with Smallest Sums,find-k-pairs-with-smallest-sums,Accepted
+Validate Binary Search Tree,validate-binary-search-tree,Accepted
+Kth Smallest Element in a BST,kth-smallest-element-in-a-bst,Accepted
+Find All K-Distant Indices in an Array,find-all-k-distant-indices-in-an-array,Accepted
+Sum of k-Mirror Numbers,sum-of-k-mirror-numbers,Accepted
+Palindrome Number,palindrome-number,Accepted
+Delete Node in a BST,delete-node-in-a-bst,Accepted
+Count Complete Tree Nodes,count-complete-tree-nodes,Accepted
+Divide a String Into Groups of Size k,divide-a-string-into-groups-of-size-k,Accepted
+Top K Frequent Elements,top-k-frequent-elements,Accepted
+Minimum Deletions to Make String K-Special,minimum-deletions-to-make-string-k-special,Accepted
+Hand of Straights,hand-of-straights,Accepted
+Task Scheduler,task-scheduler,Accepted
+Maximum Manhattan Distance After K Changes,maximum-manhattan-distance-after-k-changes,Accepted
+Online Stock Span,online-stock-span,Accepted
+Sort List,sort-list,Accepted
+Partition Array Such That Maximum Difference Is K,partition-array-such-that-maximum-difference-is-k,Accepted
+Count Primes,count-primes,Accepted
+Palindrome Partitioning,palindrome-partitioning,Accepted
+Rotate List,rotate-list,Accepted
+Search a 2D Matrix II,search-a-2d-matrix-ii,Accepted
+Find the Index of the First Occurrence in a String,find-the-index-of-the-first-occurrence-in-a-string,Accepted
+Insert into a Binary Search Tree,insert-into-a-binary-search-tree,Accepted
+Search in a Binary Search Tree,search-in-a-binary-search-tree,Accepted
+Kth Largest Element in a Stream,kth-largest-element-in-a-stream,Accepted
+Kth Missing Positive Number,kth-missing-positive-number,Accepted
+Find the Smallest Divisor Given a Threshold,find-the-smallest-divisor-given-a-threshold,Accepted
+Lexicographically Minimum String After Removing Stars,lexicographically-minimum-string-after-removing-stars,Accepted
+Roman to Integer,roman-to-integer,Accepted
+Number of Longest Increasing Subsequence,number-of-longest-increasing-subsequence,Accepted
+Distribute Candies Among Children II,distribute-candies-among-children-ii,Accepted
+Snakes and Ladders,snakes-and-ladders,Accepted
+Longest String Chain,longest-string-chain,Accepted
+Largest Divisible Subset,largest-divisible-subset,Accepted
+Find Closest Node to Given Two Nodes,find-closest-node-to-given-two-nodes,Accepted
+Maximize the Number of Target Nodes After Connecting Trees II,maximize-the-number-of-target-nodes-after-connecting-trees-ii,Accepted
+Maximize the Number of Target Nodes After Connecting Trees I,maximize-the-number-of-target-nodes-after-connecting-trees-i,Accepted
+Longest Common Subsequence,longest-common-subsequence,Accepted
+Largest Rectangle in Histogram,largest-rectangle-in-histogram,Accepted
+Divisible and Non-divisible Sums Difference,divisible-and-non-divisible-sums-difference,Accepted
+Triangle,triangle,Accepted
+Largest Color Value in a Directed Graph,largest-color-value-in-a-directed-graph,Accepted
+Find Words Containing Character,find-words-containing-character,Accepted
+Design Twitter,design-twitter,Accepted
+Remove K Digits,remove-k-digits,Accepted
+Next Greater Element I,next-greater-element-i,Accepted
+Sum of Subarray Ranges,sum-of-subarray-ranges,Accepted
+Asteroid Collision,asteroid-collision,Accepted
+Zero Array Transformation III,zero-array-transformation-iii,Accepted
+Sum of Subarray Minimums,sum-of-subarray-minimums,Accepted
+Set Matrix Zeroes,set-matrix-zeroes,Accepted
+Trapping Rain Water,trapping-rain-water,Accepted
+Valid Parentheses,valid-parentheses,Accepted
+Zero Array Transformation I,zero-array-transformation-i,Accepted
+Type of Triangle,type-of-triangle,Accepted
+Count Complete Subarrays in an Array,count-complete-subarrays-in-an-array,Accepted
+Count Largest Group,count-largest-group,Accepted
+Count the Number of Ideal Arrays,count-the-number-of-ideal-arrays,Accepted
+Count the Hidden Sequences,count-the-hidden-sequences,Accepted
+Max Consecutive Ones III,max-consecutive-ones-iii,Accepted
+Rabbits in Forest,rabbits-in-forest,Accepted
+Count the Number of Fair Pairs,count-the-number-of-fair-pairs,Accepted
+Count and Say,count-and-say,Accepted
+Count Equal and Divisible Pairs in an Array,count-equal-and-divisible-pairs-in-an-array,Accepted
+Count the Number of Good Subarrays,count-the-number-of-good-subarrays,Accepted
+Count Good Triplets in an Array,count-good-triplets-in-an-array,Accepted
+Find the City With the Smallest Number of Neighbors at a Threshold Distance,find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance,Accepted
+Count Good Triplets,count-good-triplets,Accepted
+Count Good Numbers,count-good-numbers,Accepted
+Find the Count of Good Integers,find-the-count-of-good-integers,Accepted
+  Count Symmetric Integers,count-symmetric-integers,Accepted
+Path With Minimum Effort,path-with-minimum-effort,Accepted
+Count the Number of Powerful Integers,count-the-number-of-powerful-integers,Accepted
+Minimum Operations to Make Array Values Equal to K,minimum-operations-to-make-array-values-equal-to-k,Accepted
+Find Eventual Safe States,find-eventual-safe-states,Accepted
+Course Schedule II,course-schedule-ii,Accepted
+Course Schedule,course-schedule,Accepted
+Minimum Number of Operations to Make Elements in Array Distinct,minimum-number-of-operations-to-make-elements-in-array-distinct,Accepted
+Sum of All Subset XOR Totals,sum-of-all-subset-xor-totals,Accepted
+Lowest Common Ancestor of Deepest Leaves,lowest-common-ancestor-of-deepest-leaves,Accepted
+Making A Large Island,making-a-large-island,Accepted
+Accounts Merge,accounts-merge,Accepted
+Maximum Value of an Ordered Triplet II,maximum-value-of-an-ordered-triplet-ii,Accepted
+Solving Questions With Brainpower,solving-questions-with-brainpower,Accepted
+Put Marbles in Bags,put-marbles-in-bags,Accepted
+Maximum Value of an Ordered Triplet I,maximum-value-of-an-ordered-triplet-i,Accepted
+Partition Labels,partition-labels,Accepted
+Apply Operations to Maximize Score,apply-operations-to-maximize-score,Accepted
+Maximum Number of Points From Grid Queries,maximum-number-of-points-from-grid-queries,Accepted
+Most Stones Removed with Same Row or Column,most-stones-removed-with-same-row-or-column,Accepted
+Minimum Index of a Valid Split,minimum-index-of-a-valid-split,Accepted
+Number of Operations to Make Network Connected,number-of-operations-to-make-network-connected,Accepted
+Minimum Operations to Make a Uni-Value Grid,minimum-operations-to-make-a-uni-value-grid,Accepted
+Check if Grid can be Cut into Sections,check-if-grid-can-be-cut-into-sections,Accepted
+Count Days Without Meetings,count-days-without-meetings,Accepted
+Count the Number of Complete Components,count-the-number-of-complete-components,Accepted
+Find All Possible Recipes from Given Supplies,find-all-possible-recipes-from-given-supplies,Accepted
+Minimum Cost Walk in Weighted Graph,minimum-cost-walk-in-weighted-graph,Accepted
+Best Time to Buy and Sell Stock with Cooldown,best-time-to-buy-and-sell-stock-with-cooldown,Accepted
+Best Time to Buy and Sell Stock IV,best-time-to-buy-and-sell-stock-iv,Accepted
+Minimum Operations to Make Binary Array Elements Equal to One I,minimum-operations-to-make-binary-array-elements-equal-to-one-i,Accepted
+Longest Nice Subarray,longest-nice-subarray,Accepted
+Best Time to Buy and Sell Stock III,best-time-to-buy-and-sell-stock-iii,Accepted
+Edit Distance,edit-distance,Accepted
+Distinct Subsequences,distinct-subsequences,Accepted
+Divide Array Into Equal Pairs,divide-array-into-equal-pairs,Accepted
+Minimum Time to Repair Cars,minimum-time-to-repair-cars,Accepted
+Design Spreadsheet,design-spreadsheet,Accepted
+Longest Common Prefix of K Strings After Removal,longest-common-prefix-of-k-strings-after-removal,Accepted
+Unique 3-Digit Even Numbers,unique-3-digit-even-numbers,Accepted
+Delete Operation for Two Strings,delete-operation-for-two-strings,Accepted
+Minimum Insertion Steps to Make a String Palindrome,minimum-insertion-steps-to-make-a-string-palindrome,Accepted
+House Robber IV,house-robber-iv,Accepted
+Longest Palindromic Subsequence,longest-palindromic-subsequence,Accepted
+Maximum Candies Allocated to K Children,maximum-candies-allocated-to-k-children,Accepted
+Zero Array Transformation II,zero-array-transformation-ii,Accepted
+Closest Prime Numbers in Range,closest-prime-numbers-in-range,Accepted
+Maximum Count of Positive Integer and Negative Integer,maximum-count-of-positive-integer-and-negative-integer,Accepted
+Number of Substrings Containing All Three Characters,number-of-substrings-containing-all-three-characters,Accepted
+Count of Substrings Containing Every Vowel and K Consonants II,count-of-substrings-containing-every-vowel-and-k-consonants-ii,Accepted
+Minimum Recolors to Get K Consecutive Black Blocks,minimum-recolors-to-get-k-consecutive-black-blocks,Accepted
+Alternating Groups II,alternating-groups-ii,Accepted
+Find Missing and Repeated Values,find-missing-and-repeated-values,Accepted
+Count Total Number of Colored Cells,count-total-number-of-colored-cells,Accepted
+Merge Two 2D Arrays by Summing Values,merge-two-2d-arrays-by-summing-values,Accepted
+Check if Number is a Sum of Powers of Three,check-if-number-is-a-sum-of-powers-of-three,Accepted
+Partition Array According to Given Pivot,partition-array-according-to-given-pivot,Accepted
+Apply Operations to an Array,apply-operations-to-an-array,Accepted
+Shortest Common Supersequence ,shortest-common-supersequence,Accepted
+All Nodes Distance K in Binary Tree,all-nodes-distance-k-in-binary-tree,Accepted
+Length of Longest Fibonacci Subsequence,length-of-longest-fibonacci-subsequence,Accepted
+Next Greater Element II,next-greater-element-ii,Accepted
+Maximum Absolute Sum of Any Subarray,maximum-absolute-sum-of-any-subarray,Accepted
+Min Stack,min-stack,Accepted
+Number of Sub-arrays With Odd Sum,number-of-sub-arrays-with-odd-sum,Accepted
+Most Profitable Path in a Tree,most-profitable-path-in-a-tree,Accepted
+Construct Binary Tree from Preorder and Postorder Traversal,construct-binary-tree-from-preorder-and-postorder-traversal,Accepted
+Recover a Tree From Preorder Traversal,recover-a-tree-from-preorder-traversal,Accepted
+Symmetric Tree,symmetric-tree,Accepted
+Find Elements in a Contaminated Binary Tree,find-elements-in-a-contaminated-binary-tree,Accepted
+Combination Sum III,combination-sum-iii,Accepted
+Construct Smallest Number From DI String,construct-smallest-number-from-di-string,Accepted
+Letter Tile Possibilities,letter-tile-possibilities,Accepted
+Construct the Lexicographically Largest Valid Sequence,construct-the-lexicographically-largest-valid-sequence,Accepted
+Find the Punishment Number of an Integer,find-the-punishment-number-of-an-integer,Accepted
+Product of the Last K Numbers,product-of-the-last-k-numbers,Accepted
+Minimum Operations to Exceed Threshold Value II,minimum-operations-to-exceed-threshold-value-ii,Accepted
+Sum of Beauty of All Substrings,sum-of-beauty-of-all-substrings,Accepted
+Max Sum of a Pair With Equal Sum of Digits,max-sum-of-a-pair-with-equal-sum-of-digits,Accepted
+Remove All Occurrences of a Substring,remove-all-occurrences-of-a-substring,Accepted
+Clear Digits,clear-digits,Accepted
+Maximum Nesting Depth of the Parentheses,maximum-nesting-depth-of-the-parentheses,Accepted
+Sort Characters By Frequency,sort-characters-by-frequency,Accepted
+Count Number of Bad Pairs,count-number-of-bad-pairs,Accepted
+Find the Number of Distinct Colors Among the Balls,find-the-number-of-distinct-colors-among-the-balls,Accepted
+Valid Anagram,valid-anagram,Accepted
+Isomorphic Strings,isomorphic-strings,Accepted
+Tuple with Same Product,tuple-with-same-product,Accepted
+Longest Common Prefix,longest-common-prefix,Accepted
+Largest Odd Number in String,largest-odd-number-in-string,Accepted
+Reverse Words in a String,reverse-words-in-a-string,Accepted
+Check if One String Swap Can Make Strings Equal,check-if-one-string-swap-can-make-strings-equal,Accepted
+Remove Outermost Parentheses,remove-outermost-parentheses,Accepted
+Maximum Ascending Subarray Sum,maximum-ascending-subarray-sum,Accepted
+Non-overlapping Intervals,non-overlapping-intervals,Accepted
+Longest Strictly Increasing or Strictly Decreasing Subarray,longest-strictly-increasing-or-strictly-decreasing-subarray,Accepted
+Insert Interval,insert-interval,Accepted
+Check if Array Is Sorted and Rotated,check-if-array-is-sorted-and-rotated,Accepted
+Jump Game II,jump-game-ii,Accepted
+Jump Game,jump-game,Accepted
+Valid Parenthesis String,valid-parenthesis-string,Accepted
+Find Valid Pair of Adjacent Digits in String,find-valid-pair-of-adjacent-digits-in-string,Accepted
+Maximum Points You Can Obtain from Cards,maximum-points-you-can-obtain-from-cards,Accepted
+Special Array I,special-array-i,Accepted
+Divide Nodes Into the Maximum Number of Groups,divide-nodes-into-the-maximum-number-of-groups,Accepted
+Redundant Connection,redundant-connection,Accepted
+Count Number of Nice Subarrays,count-number-of-nice-subarrays,Accepted
+Maximum Number of Fish in a Grid,maximum-number-of-fish-in-a-grid,Accepted
+Course Schedule IV,course-schedule-iv,Accepted
+Maximum Employees to Be Invited to a Meeting,maximum-employees-to-be-invited-to-a-meeting,Accepted
+Binary Subarrays With Sum,binary-subarrays-with-sum,Accepted
+Longest Repeating Character Replacement,longest-repeating-character-replacement,Accepted
+Make Lexicographically Smallest Array by Swapping Elements,make-lexicographically-smallest-array-by-swapping-elements,Accepted
+Count Servers that Communicate,count-servers-that-communicate,Accepted
+Merge k Sorted Lists,merge-k-sorted-lists,Accepted
+01 Matrix,01-matrix,Accepted
+Map of Highest Peak,map-of-highest-peak,Accepted
+Grid Game,grid-game,Accepted
+First Completely Painted Row or Column,first-completely-painted-row-or-column,Accepted
+Trapping Rain Water II,trapping-rain-water-ii,Accepted
+Minimum Cost to Make at Least One Valid Path in a Grid,minimum-cost-to-make-at-least-one-valid-path-in-a-grid,Accepted
+Coin Change II,coin-change-ii,Accepted
+Neighboring Bitwise XOR,neighboring-bitwise-xor,Accepted
+Coin Change,coin-change,Accepted
+Bitwise XOR of All Pairings,bitwise-xor-of-all-pairings,Accepted
+Minimize XOR,minimize-xor,Accepted
+Find the Prefix Common Array of Two Arrays,find-the-prefix-common-array-of-two-arrays,Accepted
+Assign Cookies,assign-cookies,Accepted
+Minimum Length of String After Operations,minimum-length-of-string-after-operations,Accepted
+Check if a Parentheses String Can Be Valid,check-if-a-parentheses-string-can-be-valid,Accepted
+Construct K Palindrome Strings,construct-k-palindrome-strings,Accepted
+Word Subsets,word-subsets,Accepted
+Counting Words With a Given Prefix,counting-words-with-a-given-prefix,Accepted
+Count Prefix and Suffix Pairs I,count-prefix-and-suffix-pairs-i,Accepted
+String Matching in an Array,string-matching-in-an-array,Accepted
+Minimum Number of Operations to Move All Balls to Each Box,minimum-number-of-operations-to-move-all-balls-to-each-box,Accepted
+Shifting Letters II,shifting-letters-ii,Accepted
+Unique Length-3 Palindromic Subsequences,unique-length-3-palindromic-subsequences,Accepted
+Number of Ways to Split Array,number-of-ways-to-split-array,Accepted
+Count Vowel Strings in Ranges,count-vowel-strings-in-ranges,Accepted
+Maximum Score After Splitting a String,maximum-score-after-splitting-a-string,Accepted
+Minimum Cost For Tickets,minimum-cost-for-tickets,Accepted
+Count Ways To Build Good Strings,count-ways-to-build-good-strings,Accepted
+Maximum Width of Binary Tree,maximum-width-of-binary-tree,Accepted
+Number of Ways to Form a Target String Given a Dictionary,number-of-ways-to-form-a-target-string-given-a-dictionary,Accepted
+Lowest Common Ancestor of a Binary Tree,lowest-common-ancestor-of-a-binary-tree,Accepted
+Maximum Sum of 3 Non-Overlapping Subarrays,maximum-sum-of-3-non-overlapping-subarrays,Accepted
+Binary Tree Zigzag Level Order Traversal,binary-tree-zigzag-level-order-traversal,Accepted
+Best Sightseeing Pair,best-sightseeing-pair,Accepted
+Target Sum,target-sum,Accepted
+Binary Tree Maximum Path Sum,binary-tree-maximum-path-sum,Accepted
+Binary Tree Level Order Traversal,binary-tree-level-order-traversal,Accepted
+Binary Tree Postorder Traversal,binary-tree-postorder-traversal,Accepted
+Binary Tree Preorder Traversal,binary-tree-preorder-traversal,Accepted
+Find Largest Value in Each Tree Row,find-largest-value-in-each-tree-row,Accepted
+Find Minimum Diameter After Merging Two Trees,find-minimum-diameter-after-merging-two-trees,Accepted
+Minimum Number of Operations to Sort a Binary Tree by Level,minimum-number-of-operations-to-sort-a-binary-tree-by-level,Accepted
+Find Building Where Alice and Bob Can Meet,find-building-where-alice-and-bob-can-meet,Accepted
+Count Subarrays of Length Three With a Condition,count-subarrays-of-length-three-with-a-condition,Accepted
+Reverse Odd Levels of Binary Tree,reverse-odd-levels-of-binary-tree,Accepted
+Delete the Middle Node of a Linked List,delete-the-middle-node-of-a-linked-list,Accepted
+Odd Even Linked List,odd-even-linked-list,Accepted
+Palindrome Linked List,palindrome-linked-list,Accepted
+Max Chunks To Make Sorted,max-chunks-to-make-sorted,Accepted
+Linked List Cycle II,linked-list-cycle-ii,Accepted
+Linked List Cycle,linked-list-cycle,Accepted
+Final Prices With a Special Discount in a Shop,final-prices-with-a-special-discount-in-a-shop,Accepted
+Construct String With Repeat Limit,construct-string-with-repeat-limit,Accepted
+Partition Array Into Two Arrays to Minimize Sum Difference,partition-array-into-two-arrays-to-minimize-sum-difference,Accepted
+Final Array State After K Multiplication Operations I,final-array-state-after-k-multiplication-operations-i,Accepted
+Button with Longest Push Time,button-with-longest-push-time,Accepted
+Continuous Subarrays,continuous-subarrays,Accepted
+Number of Provinces,number-of-provinces,Accepted
+Take Gifts From the Richest Pile,take-gifts-from-the-richest-pile,Accepted
+Find Score of an Array After Marking All Elements,find-score-of-an-array-after-marking-all-elements,Accepted
+Special Array II,special-array-ii,Accepted
+Two Best Non-Overlapping Events,two-best-non-overlapping-events,Accepted
+Minimum Limit of Balls in a Bag,minimum-limit-of-balls-in-a-bag,Accepted
+Maximum Number of Integers to Choose From a Range I,maximum-number-of-integers-to-choose-from-a-range-i,Accepted
+Move Pieces to Obtain a String,move-pieces-to-obtain-a-string,Accepted
+Make String a Subsequence Using Cyclic Increments,make-string-a-subsequence-using-cyclic-increments,Accepted
+Adding Spaces to a String,adding-spaces-to-a-string,Accepted
+Check If a Word Occurs As a Prefix of Any Word in a Sentence,check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence,Accepted
+Check If N and Its Double Exist,check-if-n-and-its-double-exist,Accepted
+Valid Arrangement of Pairs,valid-arrangement-of-pairs,Accepted
+Minimum Time to Visit a Cell In a Grid,minimum-time-to-visit-a-cell-in-a-grid,Accepted
+Minimum Obstacle Removal to Reach Corner,minimum-obstacle-removal-to-reach-corner,Accepted
+Shortest Distance After Road Addition Queries I,shortest-distance-after-road-addition-queries-i,Accepted
+Sliding Puzzle,sliding-puzzle,Accepted
+Rotating the Box,rotating-the-box,Accepted
+Flip Columns For Maximum Number of Equal Rows,flip-columns-for-maximum-number-of-equal-rows,Accepted
+Take K of Each Character From Left and Right,take-k-of-each-character-from-left-and-right,Accepted
+Maximum Sum of Distinct Subarrays With Length K,maximum-sum-of-distinct-subarrays-with-length-k,Accepted
+Defuse the Bomb,defuse-the-bomb,Accepted
+Shortest Subarray with Sum at Least K,shortest-subarray-with-sum-at-least-k,Accepted
+Find the Power of K-Size Subarrays I,find-the-power-of-k-size-subarrays-i,Accepted
+Shortest Subarray to be Removed to Make Array Sorted,shortest-subarray-to-be-removed-to-make-array-sorted,Accepted
+Minimized Maximum of Products Distributed to Any Store,minimized-maximum-of-products-distributed-to-any-store,Accepted
+Most Beautiful Item for Each Query,most-beautiful-item-for-each-query,Accepted
+Prime Subtraction Operation,prime-subtraction-operation,Accepted
+Shortest Subarray With OR at Least K II,shortest-subarray-with-or-at-least-k-ii,Accepted
+Minimum Array End,minimum-array-end,Accepted
+Maximum XOR for Each Query,maximum-xor-for-each-query,Accepted
+Find if Array Can Be Sorted,find-if-array-can-be-sorted,Accepted
+Minimum Bit Flips to Convert Number,minimum-bit-flips-to-convert-number,Accepted
+Divide Two Integers,divide-two-integers,Accepted
+Minimum Number of Changes to Make Binary String Beautiful,minimum-number-of-changes-to-make-binary-string-beautiful,Accepted
+String Compression III,string-compression-iii,Accepted
+Fibonacci Number,fibonacci-number,Accepted
+Rotate String,rotate-string,Accepted
+Circular Sentence,circular-sentence,Accepted
+Delete Characters to Make Fancy String,delete-characters-to-make-fancy-string,Accepted
+Lemonade Change,lemonade-change,Accepted
+Minimum Number of Removals to Make Mountain Array,minimum-number-of-removals-to-make-mountain-array,Accepted
+Unique Paths II,unique-paths-ii,Accepted
+Maximum Number of Moves in a Grid,maximum-number-of-moves-in-a-grid,Accepted
+House Robber II,house-robber-ii,Accepted
+Longest Square Streak in an Array,longest-square-streak-in-an-array,Accepted
+Maximal Square,maximal-square,Accepted
+Add Two Numbers,add-two-numbers,Accepted
+Height of Binary Tree After Subtree Removal Queries,height-of-binary-tree-after-subtree-removal-queries,Accepted
+Maximum Depth of Binary Tree,maximum-depth-of-binary-tree,Accepted
+N-Queens,n-queens,Accepted
+Remove Sub-Folders from the Filesystem,remove-sub-folders-from-the-filesystem,Accepted
+Flip Equivalent Binary Trees,flip-equivalent-binary-trees,Accepted
+Cousins in Binary Tree II,cousins-in-binary-tree-ii,Accepted
+Combination Sum II,combination-sum-ii,Accepted
+Subsets II,subsets-ii,Accepted
+Kth Largest Sum in a Binary Tree,kth-largest-sum-in-a-binary-tree,Accepted
+Flood Fill,flood-fill,Accepted
+Split a String Into the Max Number of Unique Substrings,split-a-string-into-the-max-number-of-unique-substrings,Accepted
+Parsing A Boolean Expression,parsing-a-boolean-expression,Accepted
+Subsets,subsets,Accepted
+Find Kth Bit in Nth Binary String,find-kth-bit-in-nth-binary-string,Accepted
+Number of Islands,number-of-islands,Accepted
+Maximum Swap,maximum-swap,Accepted
+Longest Happy String,longest-happy-string,Accepted
+Separate Black and White Balls,separate-black-and-white-balls,Accepted
+Maximal Score After Applying K Operations,maximal-score-after-applying-k-operations,Accepted
+Divide Intervals Into Minimum Number of Groups,divide-intervals-into-minimum-number-of-groups,Accepted
+The Number of the Smallest Unoccupied Chair,the-number-of-the-smallest-unoccupied-chair,Accepted
+Smallest Range Covering Elements from K Lists,smallest-range-covering-elements-from-k-lists,Accepted
+Maximum Width Ramp,maximum-width-ramp,Accepted
+Minimum Add to Make Parentheses Valid,minimum-add-to-make-parentheses-valid,Accepted
+Minimum Number of Swaps to Make the String Balanced,minimum-number-of-swaps-to-make-the-string-balanced,Accepted
+Minimum String Length After Removing Substrings,minimum-string-length-after-removing-substrings,Accepted
+String to Integer (atoi),string-to-integer-atoi,Accepted
+Sentence Similarity III,sentence-similarity-iii,Accepted
+Permutation in String,permutation-in-string,Accepted
+Divide Players Into Teams of Equal Skill,divide-players-into-teams-of-equal-skill,Accepted
+Koko Eating Bananas,koko-eating-bananas,Accepted
+Make Sum Divisible by P,make-sum-divisible-by-p,Accepted
+Rank Transform of an Array,rank-transform-of-an-array,Accepted
+Find Peak Element,find-peak-element,Accepted
+Check If Array Pairs Are Divisible by k,check-if-array-pairs-are-divisible-by-k,Accepted
+Find First and Last Position of Element in Sorted Array,find-first-and-last-position-of-element-in-sorted-array,Accepted
+Merge Intervals,merge-intervals,Accepted
+Design a Stack With Increment Operation,design-a-stack-with-increment-operation,Accepted
+All O`one Data Structure,all-oone-data-structure,Accepted
+Design Circular Deque,design-circular-deque,Accepted
+My Calendar II,my-calendar-ii,Accepted
+My Calendar I,my-calendar-i,Accepted
+Majority Element II,majority-element-ii,Accepted
+Subarray Sum Equals K,subarray-sum-equals-k,Accepted
+Sum of Prefix Scores of Strings,sum-of-prefix-scores-of-strings,Accepted
+Rotate Image,rotate-image,Accepted
+Longest Consecutive Sequence,longest-consecutive-sequence,Accepted
+Next Permutation,next-permutation,Accepted
+Spiral Matrix,spiral-matrix,Accepted
+Rearrange Array Elements by Sign,rearrange-array-elements-by-sign,Accepted
+Best Time to Buy and Sell Stock,best-time-to-buy-and-sell-stock,Accepted
+Maximum Subarray,maximum-subarray,Accepted
+Majority Element,majority-element,Accepted
+Sort Colors,sort-colors,Accepted
+Single Number,single-number,Accepted
+Move Zeroes,move-zeroes,Accepted
+Rotate Array,rotate-array,Accepted
+Remove Duplicates from Sorted Array,remove-duplicates-from-sorted-array,Accepted
+Sort an Array,sort-an-array,Accepted
+Reverse Integer,reverse-integer,Accepted
+Pow(x, n),powx-n,Accepted
+K-th Symbol in Grammar,k-th-symbol-in-grammar,Accepted
+Word Search,word-search,Accepted
+Combination Sum,combination-sum,Accepted
+Find All Duplicates in an Array,find-all-duplicates-in-an-array,Accepted
+Find the Duplicate Number,find-the-duplicate-number,Accepted
+N-ary Tree Postorder Traversal,n-ary-tree-postorder-traversal,Accepted
+Missing Number,missing-number,Accepted
+Peak Index in a Mountain Array,peak-index-in-a-mountain-array,Accepted
+Remove Element,remove-element,Accepted
+Merge Sorted Array,merge-sorted-array,Accepted
+Middle of the Linked List,middle-of-the-linked-list,Accepted
+Remove Nth Node From End of List,remove-nth-node-from-end-of-list,Accepted
+Delete Node in a Linked List,delete-node-in-a-linked-list,Accepted
+Defanging an IP Address,defanging-an-ip-address,Accepted
+Search a 2D Matrix,search-a-2d-matrix,Accepted
+Least Number of Unique Integers after K Removals,least-number-of-unique-integers-after-k-removals,Accepted
+Max Value of Equation,max-value-of-equation,Accepted
+Sqrt(x),sqrtx,Accepted
+Product of Array Except Self,product-of-array-except-self,Accepted
+Flipping an Image,flipping-an-image,Accepted
+Find the Highest Altitude,find-the-highest-altitude,Accepted
+Count Items Matching a Rule,count-items-matching-a-rule,Accepted
+Check if the Sentence Is Pangram,check-if-the-sentence-is-pangram,Accepted
+Number of Good Pairs,number-of-good-pairs,Accepted
+Kids With the Greatest Number of Candies,kids-with-the-greatest-number-of-candies,Accepted
+Richest Customer Wealth,richest-customer-wealth,Accepted
+Running Sum of 1d Array,running-sum-of-1d-array,Accepted
+Build Array from Permutation,build-array-from-permutation,Accepted
